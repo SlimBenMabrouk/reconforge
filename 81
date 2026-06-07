@@ -1,0 +1,4 @@
+usage: reconforge [-help] [-t TARGET] [-p PORTS] [-lvl1] [-lvl2] [-lvl3] [--level {lvl1,lvl2,lvl3}] [-o OUTPUT] [--max-pages MAX_PAGES]
+                  [--transport {direct,tor,burp,zap,mitmproxy}] [--tor-port TOR_PORT] [--proxy-host PROXY_HOST] [--proxy-port PROXY_PORT] [--dastardly]
+                  [--bruteforce] [--username USERNAME] [--email EMAIL] [--password PASSWORD]
+reconforge: error: unrecognized arguments: -- transport direct
